@@ -1,1 +1,1 @@
-# Investigaci-n-Tipos-de-Integridad-en-Bases-de-Datos-Relacionales
+# Investigacion-Tipos-de-Integridad-en-Bases-de-Datos-Relacionales
